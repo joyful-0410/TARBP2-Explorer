@@ -378,6 +378,24 @@ This project uses publicly available biomedical resources and open-source softwa
 
 Users should consult the original database publications and resource documentation when reusing the underlying datasets.
 
+## 13. References
+
+1. TCGA Research Network. Comprehensive molecular portraits of human breast tumours. Nature. 2012;490:61–70. doi:10.1038/nature11412.
+
+2. Goldman MJ, et al. Visualizing and interpreting cancer genomics data via the Xena platform. Nat Biotechnol. 2020;38:675–678. doi:10.1038/s41587-020-0546-8.
+
+3. Szklarczyk D, et al. The STRING database in 2023: protein-protein association networks and functional enrichment analyses for any sequenced genome of interest. Nucleic Acids Res. 2023;51(D1):D638–D646. doi:10.1093/nar/gkac1000.
+
+4. Jumper J, et al. Highly accurate protein structure prediction with AlphaFold. Nature. 2021;596:583–589. doi:10.1038/s41586-021-03819-2.
+
+5. Varadi M, et al. AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences. Nucleic Acids Res. 2024;52(D1):D368–D375. doi:10.1093/nar/gkad1011.
+
+6. Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. J Am Stat Assoc. 1958;53(282):457–481. doi:10.1080/01621459.1958.10501452.
+
+7. Cox DR. Regression models and life-tables. J R Stat Soc Series B. 1972;34(2):187–220. doi:10.1111/j.2517-6161.1972.tb00899.x.
+
+8. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Series B. 1995;57(1):289–300. doi:10.1111/j.2517-6161.1995.tb02031.x.
+
 ---
 
 **Project:** TARBP2 Cancer Bioinformatics Platform  
