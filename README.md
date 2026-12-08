@@ -1,5 +1,8 @@
 # TARBP2 Cancer Bioinformatics Platform
 
+> **🚀 Live Demo:** [Open TARBP2 Explorer](https://tarbp2-explorer.streamlit.app/)  
+> Explore the interactive bioinformatics platform directly in your browser.
+
 ### An Integrated Bioinformatics Platform for Exploring TARBP2 in Human Cancers
 
 A Python-based interactive bioinformatics platform integrating cancer gene expression analysis, tumor–normal comparisons, survival analysis, protein functional association networks, and protein structure visualization.
